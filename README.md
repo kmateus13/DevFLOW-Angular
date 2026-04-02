@@ -1,59 +1,64 @@
-# ProjetoBlog
+# 🚀 DevFLOW - Frontend (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+> A interface dinâmica, responsiva e moderna da comunidade DevFLOW.
 
-## Development server
+Este é o repositório do front-end do **DevFLOW**, desenvolvido com as práticas mais modernas do **Angular**. O projeto consome a API RESTful do DevFLOW (Spring Boot) e gerencia todo o fluxo do usuário, desde a autenticação segura até a interação com os posts e comentários.
 
-To start a local development server, run:
+*(Adicione aqui uma screenshot ou GIF da sua aplicação rodando)*
 
-```bash
-ng serve
-```
+## 💻 Tecnologias e Ferramentas
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+O projeto foi construído utilizando as versões mais recentes do ecossistema Angular, aproveitando recursos de ponta para performance e reatividade:
 
-## Code scaffolding
+* **Angular & TypeScript:** Framework principal e tipagem estática.
+* **Angular Signals:** Utilizado para o gerenciamento de estado reativo, substituindo a complexidade do RxJS na interface.
+* **Route Guards (Guardiões Funcionais):** Controle estrito de acesso às rotas (ex: `authGuard` para proteger o feed e `guestGuard` para bloquear usuários logados de acessarem a tela de login).
+* **CSS3 & Flexbox:** Estilização 100% fluida e responsiva, garantindo um layout perfeito em monitores ultra-wide ou telas de smartphones, sem o uso excessivo de *media queries*.
+* **FontAwesome:** Para a iconografia dinâmica da interface.
+* **Integração com JWT:** Armazenamento seguro e interceptação de tokens no LocalStorage para requisições autenticadas.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## ⚙️ Funcionalidades Principais
 
-```bash
-ng generate component component-name
-```
+* **Autenticação:** Telas de Login e Registro com validação de formulários reativos (`ReactiveForms`).
+* **Feed de Publicações:** Listagem de posts em tempo real, ordenados do mais recente para o mais antigo.
+* **Gestão de Conteúdo:** Criação, edição e exclusão de publicações (com renderização condicional baseada no dono do post).
+* **Engajamento:** Sistema de curtir/descurtir dinâmico e área de comentários integrada.
+* **UX/UI:** Animações de loading (spinners) para chamadas de API e design baseado no estilo "Dark Mode".
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🚀 Como executar o projeto localmente
 
-```bash
-ng generate --help
-```
+### Pré-requisitos
+Antes de começar, você precisará ter instalado em sua máquina:
+* [Node.js](https://nodejs.org/) (Versão 18 LTS ou superior recomendada)
+* [Angular CLI](https://angular.dev/tools/cli) (`npm install -g @angular/cli`)
+* A API do [DevFLOW Backend](https://github.com/kmateus13/DevFLOW-API) rodando localmente na porta `8080`.
 
-## Building
+### Passo a passo
 
-To build the project run:
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/kmateus13/DevFLOW-Angular.git
+   cd devflow-angular
 
-```bash
-ng build
-```
+2. **Instale as dependências:**
+   ```bash
+   npm install
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+3. **Configuração da API:**
+   Crie uma pasta chamada `environments` dentro do diretório `src/` e, dentro dela, crie um arquivo chamado `environment.ts` com o seguinte conteúdo:
 
-## Running unit tests
+   ```typescript
+   export const environment = {
+     production: false,
+     apiUrl: 'http://localhost:8080' 
+   };
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+4. **Execute a aplicação:**
+   ```bash
+   ng serve
+   
+5. **O servidor iniciará e a aplicação estará disponível no seu navegador em:**
+  * 👉 http://localhost:4200
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 👨‍💻 Autor
+Desenvolvido por Klisman 🚀
