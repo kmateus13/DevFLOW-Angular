@@ -1,0 +1,41 @@
+:host {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container {
+    display: flex;
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-direction: column;
+    padding: 60px 20px;
+    position: relative;
+    gap: 20px;
+}
+
+.iconAdicionar {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ff0000;
+    right: 20px;
+    bottom: 50px;
+    width: 55px;
+    height: 58px;
+    border-radius: 0.8rem;
+    font-size: 28px;
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.iconAdicionar:hover{
+    background-color: #ff6666;
+}
+
+.waiting{
+    color: #fff;
+}

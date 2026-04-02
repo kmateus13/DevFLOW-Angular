@@ -1,0 +1,22 @@
+header {
+    position: relative;
+    width: 100%;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #17171A;
+    color: #fff;
+}
+
+
+
+header h1 span {
+    color: #ff0000;
+}
+
+.btn-logout {
+    position: absolute;
+    right: 20px;
+    cursor: pointer;
+}

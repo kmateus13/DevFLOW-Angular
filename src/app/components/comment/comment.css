@@ -1,0 +1,49 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #1A1A1A;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+div .comment-header {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+div p {
+    color: #D1D5DB;
+    text-align: justify;
+}
+
+.comment-meta {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.btnsAcoes {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    color: #a0a0a0;
+}
+
+.btnsAcoes i {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+
+
+.btnsAcoes i:hover {
+    color: #ff0000;
+}

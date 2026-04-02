@@ -1,0 +1,115 @@
+.container{
+    width: 100%;
+   min-height: 100dvh;
+   position: relative;
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    background-color: #17171A;
+    width: 90%; 
+    max-width: 400px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+    border: 1px solid #252529;
+    padding: 40px 20px;
+    gap: 10px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 10px; 
+}
+
+.logo h2 {
+    color: #fff;
+    font-size: 2.2rem;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.logo h2 span {
+    color: #FF0000; 
+}
+
+.content h1{
+    color: #a0a0a0;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.content form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 8px;
+    padding: 20px;
+    justify-content: space-around;
+}
+
+.content form input{
+    padding: 10px;
+    border: 1px solid #252529;
+    background-color: #252529;
+    color: #fff;
+}
+
+
+.content form label{
+    color: #fff;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.content form button{
+    padding: 10px;
+    border: 1px solid #252529;
+    background-color: #FF0000;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.content form button:hover{
+    background-color: #a00404;
+}
+
+.link-register {
+    color: #a0a0a0;
+    text-align: center;
+    margin-top: 15px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+ 
+}
+
+.link-register:hover {
+    color: #FF0000;
+    cursor: pointer;
+}
+
+.error-msg {
+    color: #ff4d4d;
+    background-color: rgba(255, 77, 77, 0.1);
+    border: 1px solid #ff4d4d;
+    padding: 8px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.content form button:disabled {
+    background-color: #3f3f46;
+    color: #a0a0a0;
+    cursor: not-allowed;
+    border-color: #3f3f46;
+}

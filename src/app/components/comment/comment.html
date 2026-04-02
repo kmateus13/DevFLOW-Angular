@@ -1,0 +1,15 @@
+<div class="container">
+    <div class="comment-header">
+        <h3>{{comment().authorName}}</h3>
+        <div class="comment-meta">
+            <span class="comment-time">{{comment().createdAt | relativeTime}}</span>
+            @if (canEditOrDelete()) {
+            <span class="btnsAcoes">
+                <!-- <span><i class="fa-solid fa-pen" title="Editar"></i></span> -->
+                <span (click)="deleteComment()"><i  class="fa-solid fa-trash" title="Excluir"></i></span>
+            </span>
+            }
+        </div>
+    </div>
+    <p>{{comment().content}}</p>
+</div>

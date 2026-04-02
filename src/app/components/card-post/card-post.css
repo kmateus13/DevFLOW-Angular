@@ -1,0 +1,61 @@
+.card-post {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: #17171A;
+    border-radius: 8px;
+    border: 1px solid #252529;
+    padding: 40px;
+    gap: 20px;
+}
+
+.card-post:hover {
+    border-color: #ff0000;
+}
+
+.topoPost {
+    display: flex;
+    justify-content: space-between;
+    color: #ff0000;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.content h2 {
+    color: #fff;
+}
+
+.content p {
+    color: #AFABB6;
+}
+
+.content span {
+    color: #6a676e;
+}
+
+.truncate-content {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.truncate-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.containerLikes {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #AFABB6;
+}

@@ -1,0 +1,10 @@
+<app-header></app-header>
+<div class="container">
+    @for (post of posts(); track post.id) {
+    <app-card-post [post]="post"></app-card-post>
+    }@empty {
+    <p class="waiting">Aguardando posts do DevFlow...</p>
+    }
+    <a href="/post/create" class="iconAdicionar"><i class="fa-solid fa-plus"></i></a>
+</div>
+<app-footer></app-footer>

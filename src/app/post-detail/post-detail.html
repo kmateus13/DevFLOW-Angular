@@ -1,0 +1,72 @@
+<app-page-header></app-page-header>
+<main>
+    <div class="container">
+        @if (isLoading()) {
+        <div class="loading-spinner">
+                <i class="fa-solid fa-circle-notch fa-spin"></i>
+            </div>
+        } @else if (post()) {
+
+        <article>
+            <div class="post-header">
+                <div class="post-meta">
+                    <span>Publicado {{ post()?.createdAt | relativeTime}}</span>
+                    @if (canEditOrDelete()) {
+                    <div class="post-actions">
+                        <span (click)="editPost()"><i class="fa-solid fa-pen"></i></span>
+                        <span (click)="deletePost()"><i class="fa-solid fa-trash"></i></span>
+                    </div>
+                    }
+                </div>
+
+                <h1>{{ post()?.title }}</h1>
+                <h5> Usuario: {{ post()?.authorName }}</h5>
+            </div>
+            <hr>
+            <section class="post-content">
+                {{ post()?.content }}
+                <hr>
+                <div class="containerLike">
+                    <h3>Gostou deste post?</h3>
+                    <div class="likes">
+                        <span (click)="likePost()">
+
+                            <i class=" fa-heart" [class.fa-solid]="post()?.likedByMe"
+                                [class.fa-regular]="!post()?.likedByMe"></i>
+
+
+
+                        </span>
+                        <span>{{ post()?.likeCount }} {{ post()?.likeCount === 1 ? 'curtida' : 'curtidas' }}</span>
+                    </div>
+                </div>
+            </section>
+        </article>
+        <hr>
+        <section class="commentSection">
+            <h3>Comentarios <span class="badge">{{ comments().length }}</span></h3>
+            <div>
+                @for (comment of comments(); track comment.id) {
+                <app-comment [comment]="comment" (onDeleteRequest)="deleteComment($event)"></app-comment>
+                } @empty {
+                <p style="color: #a0a0a0; font-style: italic;">Seja o primeiro a comentar!</p>
+                }
+            </div>
+        </section>
+        <div class="CommentInput">
+            <h3>Adicionar Comentario</h3>
+            <form [formGroup]="commentForm" (ngSubmit)="onAddComment()">
+                <textarea name="comentario" id="comentario" formControlName="content" cols="30" rows="6"
+                    placeholder="Escreva seu comentario"></textarea>
+                <button type="submit" [disabled]="commentForm.invalid || isSubmittingComment()">
+                    {{ isSubmittingComment() ? 'Publicando...' : 'Publicar Comentario' }}
+                </button>
+            </form>
+        </div>
+        } @else {
+        <h2 style="color: #ff4d4d; text-align: center; margin-top: 50px;">Post não encontrado!</h2>
+        }
+    </div>
+</main>
+
+<app-footer></app-footer>

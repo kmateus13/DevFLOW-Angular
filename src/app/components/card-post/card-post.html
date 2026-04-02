@@ -1,0 +1,23 @@
+<div class="card-post" [routerLink]="['/post', post().id]">
+    <div class="topoPost">
+        <span>Publicado {{post().createdAt | relativeTime}}</span>
+        <span class="containerLikes">
+            @if (post().likedByMe) {
+            <i class="fa-solid fa-heart" style="color: #ff4d4d;"></i>
+            } @else {
+            <i class="fa-regular fa-heart" style="color: #a0a0a0;"></i>
+            }
+
+            <span style="margin-left: 5px;">
+                {{ post().likeCount }} {{ post().likeCount === 1 ? 'curtida' : 'curtidas' }}
+            </span>
+        </span>
+    </div>
+    <div class="content">
+        <h2 class=".truncate-title ">{{post().title}}</h2>
+        <p class="truncate-content">
+            {{post().content}}
+        </p>
+        <span> Usuario: {{post().authorName}}</span>
+    </div>
+</div>

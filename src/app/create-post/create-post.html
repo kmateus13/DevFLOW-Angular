@@ -1,0 +1,20 @@
+<app-page-header></app-page-header>
+<main>
+    <form class="container" [formGroup]="postForm" (ngSubmit)="onSubmit()">
+        <h1>{{ isEditMode() ? 'Editar Post' : 'Novo Post' }}</h1>
+
+        <input type="text" formControlName="title" placeholder="TÍTULO DO POST">
+
+        <textarea formControlName="content" cols="30" rows="10" placeholder="DESCRIÇÃO DO POST"></textarea>
+
+        <button type="submit" [disabled]="postForm.invalid || isSubmitting()">
+            @if (isSubmitting()) {
+            Salvando...
+            } @else {
+            {{ isEditMode() ? 'Salvar Alterações' : 'Publicar' }}
+            }
+        </button>
+
+    </form>
+</main>
+<app-footer></app-footer>

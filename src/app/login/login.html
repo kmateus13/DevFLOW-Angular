@@ -1,0 +1,30 @@
+<main class="container">
+    <div class="content">
+
+        <div class="logo">
+            <h2>Dev<span>FLOW</span></h2>
+        </div>
+
+
+        <h1>Login</h1>
+        
+        <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+            
+            @if (errorMessage()) {
+                <p class="error-msg">{{ errorMessage() }}</p>
+            }
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" formControlName="email" required>
+            
+            <label for="password">Senha:</label>
+            <input type="password" id="password" formControlName="password" required>
+            
+            <button type="submit" [disabled]="loginForm.invalid || isLoading()">
+                {{ isLoading() ? 'Entrando...' : 'Login' }}
+            </button>
+            
+            <a routerLink="/register" class="link-register">Não tem uma conta? Cadastre-se</a>
+        </form>
+    </div>
+</main>
