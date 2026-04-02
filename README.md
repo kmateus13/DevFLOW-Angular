@@ -4,7 +4,6 @@
 
 Este é o repositório do front-end do **DevFLOW**, desenvolvido com as práticas mais modernas do **Angular**. O projeto consome a API RESTful do DevFLOW (Spring Boot) e gerencia todo o fluxo do usuário, desde a autenticação segura até a interação com os posts e comentários.
 
-*(Adicione aqui uma screenshot ou GIF da sua aplicação rodando)*
 
 ## 💻 Tecnologias e Ferramentas
 
